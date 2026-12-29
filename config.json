@@ -1,0 +1,28 @@
+{
+  "history_file": "history.json",
+  "max_history": 50,
+  "disk_space": {
+    "path": ".",
+    "warn_free_percent": 20.0,
+    "min_free_percent": 10.0
+  },
+  "folder_size": {
+    "folders": [
+      "."
+    ],
+    "warn_folder_mb": 400.0,
+    "max_folder_mb": 500.0
+  },
+  "large_file": {
+    "folders": [
+      "."
+    ],
+    "warn_file_mb": 50.0,
+    "max_file_mb": 100.0
+  },
+  "file_age": {
+    "backup_folder": ".",
+    "max_age_days": 7,
+    "fail_age_days": 30
+  }
+}
